@@ -2,7 +2,7 @@
 
 Personal academic website for Sehyeok Kang, Ph.D. student at the KAIST Kim Jaechul Graduate School of AI and OSI Lab.
 
-The site is a dependency-free static build for GitHub Pages. It includes research interests, publications, projects, honors, education, experience, and a downloadable CV.
+The site is a dependency-free static build for GitHub Pages. Its compact academic layout includes a short profile, recent news, linked research interests, publications, and a downloadable CV.
 
 ## Local preview
 
