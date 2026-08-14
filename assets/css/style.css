@@ -279,6 +279,12 @@ h4 {
   line-height: 1.58;
 }
 
+.news-icon {
+  display: inline-block;
+  width: 1.65em;
+  text-align: left;
+}
+
 .research-list {
   border-top: 1px solid var(--line);
 }
