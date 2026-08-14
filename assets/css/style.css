@@ -139,17 +139,22 @@ h4 {
 
 .profile-overview {
   display: grid;
-  grid-template-columns: 112px minmax(0, 1fr);
+  grid-template-columns: 128px minmax(0, 1fr);
   column-gap: 34px;
   row-gap: 14px;
   align-items: start;
 }
 
-.profile-photo {
+.profile-rail {
   grid-column: 1;
   grid-row: 1 / span 2;
-  width: 112px;
-  max-width: 112px;
+  width: 128px;
+}
+
+.profile-photo {
+  display: block;
+  width: 128px;
+  max-width: 128px;
   height: auto;
   border: 1px solid var(--line);
   border-radius: 3px;
@@ -191,25 +196,34 @@ h4 {
 }
 
 .profile-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 3px 0;
-  margin: 16px 0 0;
+  display: grid;
+  gap: 0;
+  margin: 12px 0 0;
   padding: 0;
   list-style: none;
-  font-size: 0.86rem;
-  line-height: 1.5;
+  font-size: 0.78rem;
+  line-height: 1.35;
 }
 
-.profile-links li + li::before {
-  content: "\00b7";
-  margin: 0 10px;
-  color: var(--muted);
+.profile-links a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  min-height: 24px;
 }
 
 .profile-links a,
 .paper-refs a {
   text-decoration: none;
+}
+
+.profile-link-icon {
+  flex: 0 0 1.35em;
+  width: 1.35em;
+  text-align: center;
+  font-size: 0.96rem;
+  line-height: 1;
 }
 
 .section {
@@ -573,15 +587,19 @@ h4 {
   }
 
   .profile-overview {
-    grid-template-columns: 88px minmax(0, 1fr);
-    column-gap: 18px;
+    grid-template-columns: 104px minmax(0, 1fr);
+    column-gap: 20px;
     row-gap: 24px;
   }
 
-  .profile-photo {
+  .profile-rail {
     grid-row: 1;
-    width: 88px;
-    max-width: 88px;
+    width: 104px;
+  }
+
+  .profile-photo {
+    width: 104px;
+    max-width: 104px;
   }
 
   .profile-heading h1 {
@@ -594,7 +612,8 @@ h4 {
   }
 
   .profile-links {
-    margin-top: 14px;
+    margin-top: 10px;
+    font-size: 0.74rem;
   }
 
   .section {
@@ -617,22 +636,39 @@ h4 {
 
 @media (max-width: 520px) {
   .profile-overview {
-    grid-template-columns: 76px minmax(0, 1fr);
+    grid-template-columns: 104px minmax(0, 1fr);
     column-gap: 16px;
   }
 
+  .profile-rail {
+    width: 104px;
+  }
+
   .profile-photo {
-    width: 76px;
-    max-width: 76px;
+    width: 104px;
+    max-width: 104px;
   }
 
   .profile-heading h1 {
     font-size: 1.45rem;
   }
 
-  .profile-heading p,
-  .profile-links {
+  .profile-heading p {
     font-size: 0.8rem;
+  }
+
+  .profile-links {
+    font-size: 0.72rem;
+  }
+
+  .profile-links a {
+    gap: 4px;
+    white-space: nowrap;
+  }
+
+  .profile-link-icon {
+    flex-basis: 1.2em;
+    width: 1.2em;
   }
 
   .profile-bio > p {
@@ -688,13 +724,17 @@ h4 {
   }
 
   .profile-overview {
-    grid-template-columns: 90px minmax(0, 1fr);
+    grid-template-columns: 104px minmax(0, 1fr);
     column-gap: 24px;
   }
 
+  .profile-rail {
+    width: 104px;
+  }
+
   .profile-photo {
-    width: 90px;
-    max-width: 90px;
+    width: 104px;
+    max-width: 104px;
   }
 
   .section {

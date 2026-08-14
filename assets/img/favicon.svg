@@ -1,4 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SK">
-  <rect x="2" y="2" width="60" height="60" rx="10" fill="#ffffff" stroke="#0b4f8a" stroke-width="4"/>
-  <text x="32" y="40" fill="#0b4f8a" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">SK</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sun">
+  <g fill="none" stroke="#efa521" stroke-linecap="round" stroke-width="4">
+    <path d="M32 3v7M32 54v7M3 32h7M54 32h7"/>
+    <path d="M11.5 11.5l5 5M47.5 47.5l5 5M52.5 11.5l-5 5M16.5 47.5l-5 5"/>
+  </g>
+  <circle cx="32" cy="32" r="17.5" fill="#ffd45c" stroke="#efa521" stroke-width="2"/>
+  <circle cx="26" cy="29" r="1.8" fill="#704600"/>
+  <circle cx="38" cy="29" r="1.8" fill="#704600"/>
+  <path d="M25 36.5c2 3 4.4 4.5 7 4.5s5-1.5 7-4.5" fill="none" stroke="#704600" stroke-linecap="round" stroke-width="2.2"/>
 </svg>
